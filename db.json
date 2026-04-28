@@ -1,0 +1,209 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Подготовить план релиза",
+      "description": "Собрать список задач для релиза v1.",
+      "status": "todo",
+      "priority": "high",
+      "deadline": "2026-05-04",
+      "tags": [
+        "planning",
+        "release"
+      ],
+      "createdAt": "2026-04-21T10:00:00.000Z",
+      "updatedAt": "2026-04-21T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Настроить JSON Server",
+      "description": "Поднять моковый backend для разработки.",
+      "status": "inProgress",
+      "priority": "medium",
+      "deadline": "2026-05-01",
+      "tags": [
+        "backend"
+      ],
+      "createdAt": "2026-04-20T12:30:00.000Z",
+      "updatedAt": "2026-04-25T08:10:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Сверстать карточку задачи",
+      "description": "Сделать адаптивную карточку с чипами.",
+      "status": "done",
+      "priority": "medium",
+      "deadline": "2026-04-24",
+      "tags": [
+        "frontend",
+        "ui"
+      ],
+      "createdAt": "2026-04-18T09:30:00.000Z",
+      "updatedAt": "2026-04-24T15:40:00.000Z"
+    },
+    {
+      "id": "4",
+      "title": "Добавить фильтр по статусу",
+      "description": "Фильтрация списка по состоянию задачи.",
+      "status": "todo",
+      "priority": "low",
+      "deadline": "2026-05-07",
+      "tags": [
+        "frontend",
+        "filters"
+      ],
+      "createdAt": "2026-04-23T14:15:00.000Z",
+      "updatedAt": "2026-04-23T14:15:00.000Z"
+    },
+    {
+      "id": "5",
+      "title": "Интегрировать RTK Query",
+      "description": "Подключить API слой и кеширование.",
+      "status": "inProgress",
+      "priority": "high",
+      "deadline": "2026-05-02",
+      "tags": [
+        "frontend",
+        "api"
+      ],
+      "createdAt": "2026-04-19T11:45:00.000Z",
+      "updatedAt": "2026-04-27T09:50:00.000Z"
+    },
+    {
+      "id": "6",
+      "title": "Добавить пагинацию",
+      "description": "Постраничный вывод задач на главной.",
+      "status": "todo",
+      "priority": "medium",
+      "deadline": "2026-05-08",
+      "tags": [
+        "frontend",
+        "pagination"
+      ],
+      "createdAt": "2026-04-22T16:20:00.000Z",
+      "updatedAt": "2026-04-22T16:20:00.000Z"
+    },
+    {
+      "id": "7",
+      "title": "Реализовать модалку удаления",
+      "description": "Подтверждать удаление задачи через диалог.",
+      "status": "todo",
+      "priority": "high",
+      "deadline": "2026-05-03",
+      "tags": [
+        "ui",
+        "ux"
+      ],
+      "createdAt": "2026-04-26T10:00:00.000Z",
+      "updatedAt": "2026-04-26T10:00:00.000Z"
+    },
+    {
+      "id": "8",
+      "title": "Проверить валидацию формы",
+      "description": "Настроить zod-схему и обработку ошибок.",
+      "status": "inProgress",
+      "priority": "high",
+      "deadline": "2026-04-30",
+      "tags": [
+        "forms",
+        "validation"
+      ],
+      "createdAt": "2026-04-24T09:10:00.000Z",
+      "updatedAt": "2026-04-28T07:25:00.000Z"
+    },
+    {
+      "id": "9",
+      "title": "Написать README",
+      "description": "Описать запуск и архитектурные решения.",
+      "status": "todo",
+      "priority": "low",
+      "deadline": "2026-05-10",
+      "tags": [
+        "docs"
+      ],
+      "createdAt": "2026-04-27T13:05:00.000Z",
+      "updatedAt": "2026-04-28T20:33:26.946Z"
+    },
+    {
+      "id": "10",
+      "title": "Починить баг с фильтром по тегу",
+      "description": "Фильтр по массиву тегов делается на клиенте.",
+      "status": "todo",
+      "priority": "medium",
+      "deadline": "2026-04-27",
+      "tags": [
+        "bugfix",
+        "filters"
+      ],
+      "createdAt": "2026-04-25T08:00:00.000Z",
+      "updatedAt": "2026-04-25T08:00:00.000Z"
+    },
+    {
+      "title": "12345",
+      "description": "12345",
+      "status": "todo",
+      "priority": "medium",
+      "deadline": "2026-04-30",
+      "tags": [
+        "backend"
+      ],
+      "createdAt": "2026-04-30T17:59:16.216Z",
+      "updatedAt": "2026-04-30T18:00:11.907Z",
+      "id": "2NgCMEk"
+    }
+  ],
+  "tags": [
+    {
+      "id": "1",
+      "name": "planning"
+    },
+    {
+      "id": "2",
+      "name": "release"
+    },
+    {
+      "id": "3",
+      "name": "backend"
+    },
+    {
+      "id": "4",
+      "name": "frontend"
+    },
+    {
+      "id": "5",
+      "name": "ui"
+    },
+    {
+      "id": "6",
+      "name": "filters"
+    },
+    {
+      "id": "7",
+      "name": "pagination"
+    },
+    {
+      "id": "8",
+      "name": "forms"
+    },
+    {
+      "id": "9",
+      "name": "validation"
+    },
+    {
+      "id": "10",
+      "name": "docs"
+    },
+    {
+      "id": "11",
+      "name": "api"
+    },
+    {
+      "id": "12",
+      "name": "ux"
+    },
+    {
+      "id": "13",
+      "name": "bugfix"
+    }
+  ]
+}

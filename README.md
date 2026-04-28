@@ -1,73 +1,74 @@
-# React + TypeScript + Vite
+# Task Manager SPA
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Single page application for task management built with React, TypeScript and Vite.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React + TypeScript
+- Vite
+- Redux Toolkit + RTK Query
+- React Router
+- react-hook-form + zod
+- MUI
+- JSON Server (mock backend)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Task list page with cards
+- Filters by status, priority and tag
+- Search by title
+- Sorting by created date and deadline
+- Pagination
+- Task details page (`/task/:id`)
+- Create/edit task in modal form with validation
+- Delete task with confirmation dialog
+- Separate PATCH request for quick status update
+- Tag list loading and creating new tags from form
+- Overdue tasks highlight
 
-## Expanding the ESLint configuration
+## Project Structure (FSD-lite)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- `src/api` - RTK Query API layer
+- `src/components` - reusable shared UI components
+- `src/features` - feature-level modules (list, filters, form, status update, delete)
+- `src/pages` - route pages
+- `src/types` - domain types
+- `src/app` - app bootstrap (`store`, `router`)
+- `src/lib` - utility functions
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Run Project
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+1. Install dependencies:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+nvm use
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+2. Run mock backend:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run server
 ```
+
+3. Run frontend:
+
+```bash
+npm run dev
+```
+
+Or run both in parallel:
+
+```bash
+npm run dev:all
+```
+
+Frontend: `http://localhost:5173`  
+Mock API: `http://localhost:3001`
+
+## API Notes
+
+- Tasks CRUD uses `tasks` resource.
+- Quick status switch uses separate `PATCH /tasks/:id`.
+- Tags are stored in `tags` resource (`GET`, `POST`).
+- Tag filtering is finalized on client side, because JSON Server has limitations when filtering array fields.
